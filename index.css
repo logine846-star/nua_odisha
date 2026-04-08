@@ -1,0 +1,255 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #e6fff5;
+
+.banner {
+  background-color:#e6fff5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  margin-right: 20px;
+}
+
+.title {
+  color: #0a7a3d;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #c40000;
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.right {
+  color: #c40000;
+  font-size: 16px;
+  font-weight: bold;
+}
+.navbarlist {
+  gap: 70px;
+  margin-left: auto;
+}
+
+/* cards */
+
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+.card {
+height: ;
+width: 240px;
+}
+
+.red {
+  background: #e53935;
+}
+
+.green {
+  background: #2e7d32;
+}
+
+.icon {
+  font-size: 20px;
+}
+
+.wrapper {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.card-2{
+background-color: #e7e7e7;
+width: 350px;
+
+}
+.nua-logo{
+width: 350px;
+
+}
+.about{
+    display: flex;
+    margin-top: 20px;
+}
+.About_odisha{
+font-size: x-large;
+color: #7c2a28;
+}
+
+.Our_Students{
+  text-align: center;
+  color: rgb(218, 157, 26);
+  font-size: 50px;
+
+}
+.placement{
+  width: auto;
+  margin: 50px 27%;
+ 
+}
+
+
+.partners-section {
+    background-color: #e9f7ef; /* Light greenish background from the image */
+    padding: 40px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.partners-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1a2a3a;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.partners-title .highlight {
+    color: #d31d1d; 
+}
+
+
+.partners-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.partner-card {
+    background-color: #ffffff;
+    width: 200px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow for the card effect */
+    border-radius: 2px;
+}
+
+
+.partner-card img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* footer  */
+
+.footer-container {
+            display: flex;
+            j;
+            padding: 40px 10%;
+            color: #166534; /* Dark green text */
+        }
+
+        .footer-column {
+            flex: 1;
+            padding: 0 20px;
+        }
+
+        
+        .center-column {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 12px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .welcome-text {
+            line-height: 1.6;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+
+        .visitor-counter {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .social-icons, .associations {
+            margin-top: 15px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .assoc-logo {
+            width: 50px;
+            height: auto;
+        }
+
+
+
+        
